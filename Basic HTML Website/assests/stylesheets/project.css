@@ -1,0 +1,150 @@
+/*
+===================================== 
+Univarsal reset
+===================================== 
+*/
+
+*,
+*::after,
+*::before {
+    margin: 0;
+    box-sizing: border-box;
+    font-family: monospace, cursive;
+}
+
+
+/*
+===================================== 
+NAV BAR 
+===================================== 
+*/
+
+#nav_container {
+    position: fixed;
+    top: 0px;
+    padding: 24px 48px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 10;
+    width: 100%;
+    background-color: #F2EDE6;
+    border-bottom: 0.2px solid black;
+}
+
+#nav_container div {
+    display: flex;
+}
+
+#nav_image_div_tag {
+    height: 48px;
+    width: 48px;
+    border-radius: 8px;
+    background: #000;
+}
+
+#nav_name_p_tag {
+    font-size: 24px;
+    padding-left: 16px;
+    display: flex;
+    align-self: center;
+}
+
+#nav_container nav {
+    font-size: 16px;
+    display: flex;
+    align-self: center;
+    gap: 24px;
+}
+
+#nav_container nav a {
+    color: #000;
+    text-decoration: none;
+}
+
+#nav_container nav a:nth-child(2)::after {
+    display: block;
+    margin-top: 5px;
+    content: "";
+    height: 4px;
+    width: 0%;
+    background-color: #000;
+    border-radius: 2px;
+    animation: nav_width 1s forwards;
+}
+
+@keyframes nav_width {
+    to {
+        width: 100%;
+    }
+}
+
+
+
+/* 
+    ===================================== 
+    Projects
+    ===================================== 
+*/
+
+#prj_container {
+    /* position: relative; */
+    /* height: calc(100vh - 126px); */
+    /* min-height: calc(100vh - 126px) ; */
+    margin-top: 96px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: top;
+    gap: 40px;
+    padding: 40px;
+}
+
+.project_card {
+    border: 1px solid black;
+    border-radius: 15px ;
+    width: 350px;
+    height: auto;
+    padding: 24px;
+}
+
+.prj_heading {
+    font-family: cursive;
+    font-size: 20px;
+    font-weight: 900;
+    margin-bottom: 8px;
+}
+
+.prj_desc {
+    margin-bottom: 8px;
+}
+
+.prj_visit_link {
+    text-decoration: none;
+    color: #2477C5;
+    cursor: pointer;
+}
+
+
+/* 
+    ===================================== 
+    Footer
+    ===================================== 
+*/
+
+#footer_container {
+    position: fixed;
+    bottom: 0;
+    background: #F2EDE6;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top: 0.2px solid black;
+    border-bottom: 0.2px solid black;
+    width: 100%;
+}
+
+#footer_container small {
+    font-family: cursive;
+    font-size: 16px;
+}
